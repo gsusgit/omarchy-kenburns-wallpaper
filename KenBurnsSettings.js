@@ -279,7 +279,8 @@ function wantsTrace(text) {
 }
 
 // The shell keeps one Service.qml. A bar button asks bar.shell.serviceFor for
-// it, and that call only succeeds on the button's own facade. Inside another
+// its own module id (PluginShellApi only resolves the caller's service; looking
+// up other plugins — especially omarchy.lock — is blocked). Inside another
 // plugin's tray the facade belongs to the tray, the lookup returns null, and
 // the panel would keep the default (enabled) and refuse to write. The service
 // publishes itself here; the button uses this when the facade lookup is empty.

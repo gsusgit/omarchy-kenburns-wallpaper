@@ -28,7 +28,7 @@ current wallpaper: the image itself zooms and drifts.
 
 ## Requirements
 
-- [Omarchy](https://omarchy.org) 4 (Quattro) with the Quickshell bar
+- [Omarchy](https://omarchy.org) 4.5 or 4.6 (Quattro) with the Quickshell bar
 - Hyprland (Wayland)
 - `inotifywait` from `inotify-tools` (used to notice wallpaper / theme changes)
 
@@ -144,9 +144,11 @@ icon to toggle the animation.
 
 ## Releases
 
-Tagged GitHub releases match `version` in `manifest.json`. This tree is **v5.1.4**:
-the plugin id, install folder, settings path, and IPC target are
-`io.github.gsusgit.kenburnswallpaper` / `kenburnswallpaper`.
+Tagged GitHub releases match `version` in `manifest.json`. This tree is **v5.1.5**:
+loads on Omarchy 4.5 and 4.6 (Loader remap guard for `ScreenMoveRemap`;
+`Commons.Color` / `shell.sessionLocked`). The plugin id, install folder,
+settings path, and IPC target are `io.github.gsusgit.kenburnswallpaper` /
+`kenburnswallpaper`.
 
 ## License
 

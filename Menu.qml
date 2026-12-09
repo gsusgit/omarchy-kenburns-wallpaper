@@ -1,6 +1,7 @@
 import QtQuick
 import Quickshell
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "KenBurnsSettings.js" as Settings
 
@@ -359,7 +360,7 @@ Panel {
               selected: root.shownDrift === modelData.value
               bordered: true
               foreground: root.barForeground
-              accent: Color.accent
+              accent: Commons.Color.accent
               background: "transparent"
               fontFamily: root.fontFamily
               onClicked: {
