@@ -6,7 +6,6 @@ import Quickshell.Services.UPower
 import Quickshell.Wayland
 import QtQuick.Effects
 import qs.Commons
-import qs.Ui
 import "KenBurnsSettings.js" as Settings
 
 // Ken Burns Wallpaper.
@@ -592,8 +591,11 @@ Item {
   }
 
   // ------------------------------------------------------- pause when unseen
-  readonly property var lockService: shell && shell.serviceFor ? shell.serviceFor("omarchy.lock") : null
-  readonly property bool sessionLocked: !!(lockService && lockService.locked)
+  // Omarchy 4.6+ mirrors lock state on the plugin facade as shell.sessionLocked.
+  // Third-party plugins cannot look up omarchy.lock (PluginShellApi only resolves
+  // the plugin's own service, and auth services are blocked). On 4.5 the scalar
+  // is absent, so this stays false — the same outcome the restricted lookup had.
+  readonly property bool sessionLocked: !!(shell && shell.sessionLocked)
 
   property var screensaverWindows: ({})
   property int screensaverWindowCount: 0
@@ -882,7 +884,7 @@ Item {
         return false
       }
 
-      ScreenMoveRemap {
+      KenBurnsScreenMoveRemap {
         id: remapGuard
         window: win
       }
