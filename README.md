@@ -145,9 +145,10 @@ icon to toggle the animation.
 ## Releases
 
 Tagged GitHub releases match `version` in `manifest.json`. This tree is **v5.1.5**:
-loads on Omarchy 4.5 and 4.6 (vendored monitor-move remap; `Commons.Color` /
-`shell.sessionLocked`). The plugin id, install folder, settings path, and IPC
-target are `io.github.gsusgit.kenburnswallpaper` / `kenburnswallpaper`.
+loads on Omarchy 4.5 and 4.6 (Loader remap guard for `ScreenMoveRemap`;
+`Commons.Color` / `shell.sessionLocked`). The plugin id, install folder,
+settings path, and IPC target are `io.github.gsusgit.kenburnswallpaper` /
+`kenburnswallpaper`.
 
 ## License
 

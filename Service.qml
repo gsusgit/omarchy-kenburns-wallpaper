@@ -884,7 +884,7 @@ Item {
         return false
       }
 
-      KenBurnsScreenMoveRemap {
+      KenBurnsRemapGuard {
         id: remapGuard
         window: win
       }
